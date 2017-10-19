@@ -1,4 +1,4 @@
-# IIS Update for .NET Core 2
+# IIS with .NET Core 2
 
 [Microsoft documentation](https://docs.microsoft.com/en-us/aspnet/core/publishing/iis?tabs=aspnetcore2x)   
 Assuming server has an existing IIS installed and running.   
