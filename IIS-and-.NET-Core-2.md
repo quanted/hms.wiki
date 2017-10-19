@@ -1,6 +1,6 @@
 # IIS Update for .NET Core 2
 
-Microsoft documentation: https://docs.microsoft.com/en-us/aspnet/core/publishing/iis?tabs=aspnetcore2x   
+[Microsoft documentation](https://docs.microsoft.com/en-us/aspnet/core/publishing/iis?tabs=aspnetcore2x)   
 Assuming server has an existing IIS installed and running.   
 
 ### Setup Procedure:   
